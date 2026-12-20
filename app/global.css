@@ -175,6 +175,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .footer-bottom > div { display: flex; flex-wrap: wrap; gap: 22px; }
 .footer-bottom a:hover { color: var(--electric); }
 
+@media (min-width: 601px) { .hero-actions { display: grid; grid-template-columns: repeat(2, max-content); } .hero-work-link { grid-column: 1 / -1; justify-self: start; } }
 @media (min-width: 1080px) { .work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 800px) {
   .site-shell { width: min(100% - 40px, 680px); }
