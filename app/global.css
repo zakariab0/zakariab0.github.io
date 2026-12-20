@@ -66,7 +66,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .work-item--beon-gmbh .work-visual { background: #e4e6e2; color: #1e2826; }
 .work-item--beon-gmbh .work-visual img { max-width: 47%; }
 .work-item--nailah-ai .work-visual { background: #f4dce4; color: #6a183c; }
-.work-item--nailah-ai .work-visual img { max-height: 50%; }
+.work-item--nailah-ai .work-visual img { max-height: 50%; mix-blend-mode: multiply; }
 .work-item--oxemt .work-visual { background: #e3e1f3; color: #383657; }
 .work-item--oxemt .work-visual img { max-height: 72%; }
 .work-item--tadartino .work-visual { background: #d2e8ed; color: #123647; }
