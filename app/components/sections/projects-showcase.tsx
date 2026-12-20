@@ -13,8 +13,8 @@ type Project = {
 };
 
 const projects: Project[] = projectData;
-const liveProjects = projects.filter((project) => project.website);
-const mobileApps = projects.filter((project) => project.slug === "wardak" || project.slug === "sahsah");
+const liveProjects = projects.filter((project) => project.website && project.slug !== "sakinah-ai");
+const mobileApps = projects.filter((project) => project.slug === "sakinah-ai" || project.slug === "wardak" || project.slug === "sahsah");
 
 function LiveProject({ project, index }: { project: Project; index: number }) {
   return (
@@ -37,7 +37,7 @@ export default function ProjectsShowcase() {
     <section id="projects" className="section-block" aria-labelledby="projects-title">
       <div className="section-heading"><p className="eyebrow">01 / Work</p><div className="section-heading-row"><h2 id="projects-title">Selected projects.</h2><p>Products and websites.</p></div></div>
       <ul className="work-grid">{liveProjects.map((project, index) => <LiveProject key={project.slug} project={project} index={index} />)}</ul>
-      <div className="work-footer"><div className="mobile-projects"><span className="mobile-projects-label">More mobile apps</span>{mobileApps.map((project) => <div className="mobile-app" key={project.slug}><img src={project.logo} alt={`${project.title} app icon`} loading="lazy" /><span><strong>{project.title}</strong><small>iOS app</small></span></div>)}</div><a className="github-projects" href="https://github.com/zakariab0?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="View Zakaria Bounou's public projects on GitHub"><SiGithub aria-hidden="true" /><span>GitHub projects</span><span aria-hidden="true">↗</span></a></div>
+      <div className="work-footer"><div className="mobile-projects"><span className="mobile-projects-label">More mobile apps</span>{mobileApps.map((project) => <div className="mobile-app" key={project.slug}><img src={project.logo} alt={`${project.title} app icon`} loading="lazy" /><span><strong>{project.website ? <a href={project.website} target="_blank" rel="noopener noreferrer">{project.title} ↗</a> : project.title}</strong><small>{project.slug === "sakinah-ai" ? "Android app" : "iOS app"}</small></span></div>)}</div><a className="github-projects" href="https://github.com/zakariab0?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="View Zakaria Bounou's public projects on GitHub"><SiGithub aria-hidden="true" /><span>GitHub projects</span><span aria-hidden="true">↗</span></a></div>
     </section>
   );
 }
