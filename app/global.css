@@ -36,13 +36,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .hero h1 em, .about-block h2 em { font-weight: 400; }
 .hero h1 em { color: var(--electric); }
 .hero-bottom { grid-column: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding-top: 22px; }
-.hero-role { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 13px; font-weight: 600; }
-.hero-signal { display: inline-block; flex: none; width: 9px; height: 9px; border-radius: 100%; background: #f28769; }
+.hero-socials { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.hero-socials a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 34px; min-width: 34px; border: 1px solid #6d8d85; padding: 0 8px; color: #f9f8ef; font-size: 12px; font-weight: 650; }
+.hero-socials a:hover { border-color: var(--electric); color: var(--electric); }
+.hero-socials svg { width: 15px; height: 15px; flex: none; }
 .hero-intro { max-width: 330px; }
 .hero-intro p { margin: 0 0 16px; font-size: clamp(16px, 1.6vw, 20px); line-height: 1.45; letter-spacing: -.03em; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 10px 18px; }
-.hero-actions a { border-bottom: 1px solid #d6e7dc; padding-bottom: 6px; font-size: 12px; font-weight: 650; }
-.hero-actions a:hover { color: var(--electric); }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.hero-actions a { font-size: 11px; font-weight: 700; }
+.hero-work-link { margin-right: 5px; border-bottom: 1px solid #d6e7dc; padding-bottom: 4px; }
+.hero-work-link:hover { color: var(--electric); }
+.hero-resume-button { display: inline-flex; align-items: center; min-height: 33px; border: 1px solid var(--electric); padding: 0 9px; white-space: nowrap; }
+.hero-resume-button:hover { background: #d3ef8130; }
+.hero-resume-button--filled { background: var(--electric); color: var(--deep); }
+.hero-resume-button--filled:hover { background: #e5f7b7; }
 
 .section-block { padding: 58px 0 0; scroll-margin-top: 24px; }
 .section-heading { margin-bottom: 22px; }
