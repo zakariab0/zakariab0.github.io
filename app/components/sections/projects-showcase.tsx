@@ -16,7 +16,7 @@ const otherProjects = projects.filter((project) => !project.website);
 
 function LiveProject({ project, index }: { project: Project; index: number }) {
   return (
-    <li className={`work-item work-item--${project.slug} ${index === 0 || index === 5 ? "work-item--wide" : ""}`}>
+    <li className={`work-item work-item--${project.slug}`}>
       <a className="work-visual" href={project.website!} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title} website in a new tab`}>
         {project.logo && <img src={project.logo} alt={`${project.title} logo`} loading={index > 1 ? "lazy" : "eager"} />}
         <span className="work-visual-arrow" aria-hidden="true">↗</span>
