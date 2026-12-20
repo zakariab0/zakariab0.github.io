@@ -93,6 +93,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .mobile-app img { width: 38px; height: 38px; border-radius: 9px; object-fit: cover; }
 .mobile-app span { display: flex; flex-direction: column; gap: 2px; }
 .mobile-app strong { font-size: 13px; }
+.mobile-app a { border-bottom: 1px solid currentColor; }
 .mobile-app a:hover { color: var(--accent); }
 .mobile-app small { color: var(--muted); font-size: 10px; }
 .github-projects { display: inline-flex; align-items: center; gap: 9px; flex: none; border-bottom: 1px solid var(--ink); padding-bottom: 3px; font-size: 12px; font-weight: 700; }
@@ -220,7 +221,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .mobile-projects { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 5px; }
   .mobile-projects-label { grid-column: 1 / -1; }
   .mobile-app { gap: 5px; }
-  .mobile-app img { width: 32px; height: 32px; }
+  .mobile-app img { width: 28px; height: 28px; }
   .mobile-app strong { font-size: 11px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .work-visual > img, .work-visual-arrow { transition: none; } }
