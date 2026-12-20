@@ -9,3 +9,5 @@
 - Sakinah icon: local Android app source at `android/app/src/main/res/drawable-nodpi/app_icon_art.png`.
 
 The flags reflect the project locations supplied by Zakaria. The European Union flag represents Tadartino's broader European reach, rather than a country.
+- Wardak icon: local Safwa iOS app source at `Safwa/Resources/Assets.xcassets/AppIcon.appiconset/SafwaAppIcon.png`.
+- Sahsah icon: local iOS app source at `SahSah/Assets.xcassets/AppIcon.appiconset/sahsah-app-icon.png`.

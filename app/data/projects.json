@@ -169,7 +169,7 @@
   },
   {
     "slug": "wardak",
-    "title": "Wardak — Quran Reading Unlocks Screen Time (iOS)",
+    "title": "Wardak",
     "description": "Native iOS app built on Apple's Family Controls / Screen Time: completing a Quran reading session grants a shared app-usage pool; when it runs out, the chosen apps are shielded again. On-device only.",
     "longDescription": "A genuinely hard iOS build using the Family Controls, ManagedSettings and DeviceActivity frameworks. Ships the main app plus three system extensions (device-activity monitor, shield action, shield configuration), RevenueCat subscriptions, deep-linking from shield notifications, a committed Quran SQLite dataset, 38 unit tests and a Fastlane release pipeline. (Arabic name: صفوة / Safwa, by Golden Hands.)",
     "tech": [
@@ -188,11 +188,12 @@
     "featured": true,
     "year": 2026,
     "status": "active",
-    "private": true
+    "private": true,
+    "logo": "/logos/wardak.png"
   },
   {
     "slug": "sahsah",
-    "title": "Sahsah — Native iOS Wake-Up App (SwiftUI)",
+    "title": "Sahsah",
     "description": "Arabic-first native iOS wake-up app for heavy snoozers: mission-based waking, wake history and insights, built on a token design system and a template-driven onboarding engine.",
     "longDescription": "A SwiftUI app implemented from an approved product handoff — full Arabic RTL, mint/light onboarding and a dark main app, a mission flow to actually get users out of bed, wake history and insights. Architected for scale with a token-based design system, a config-per-page onboarding engine and a reusable component library.",
     "tech": [
@@ -208,7 +209,8 @@
     "featured": true,
     "year": 2026,
     "status": "active",
-    "private": true
+    "private": true,
+    "logo": "/logos/sahsah.png"
   },
   {
     "slug": "ozo",

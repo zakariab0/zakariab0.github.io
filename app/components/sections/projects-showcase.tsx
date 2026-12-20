@@ -1,3 +1,4 @@
+import { SiGithub } from "react-icons/si";
 import projectData from "../../data/projects.json";
 
 type Project = {
@@ -13,7 +14,7 @@ type Project = {
 
 const projects: Project[] = projectData;
 const liveProjects = projects.filter((project) => project.website);
-const otherProjects = projects.filter((project) => !project.website);
+const mobileApps = projects.filter((project) => project.slug === "wardak" || project.slug === "sahsah");
 
 function LiveProject({ project, index }: { project: Project; index: number }) {
   return (
@@ -36,7 +37,7 @@ export default function ProjectsShowcase() {
     <section id="projects" className="section-block" aria-labelledby="projects-title">
       <div className="section-heading"><p className="eyebrow">01 / Work</p><div className="section-heading-row"><h2 id="projects-title">Selected projects.</h2><p>Products and websites.</p></div></div>
       <ul className="work-grid">{liveProjects.map((project, index) => <LiveProject key={project.slug} project={project} index={index} />)}</ul>
-      <details className="archive"><summary>Other projects <span aria-hidden="true">+</span></summary><ul className="archive-list">{otherProjects.map((project) => <li key={project.slug}><div><span className="archive-category">{project.category} {project.year ? `· ${project.year}` : ""}</span><h3>{project.title}</h3></div>{project.github && <a href={project.github} target="_blank" rel="noopener noreferrer">Source ↗</a>}</li>)}</ul></details>
+      <div className="work-footer"><div className="mobile-projects"><span className="mobile-projects-label">More mobile apps</span>{mobileApps.map((project) => <div className="mobile-app" key={project.slug}><img src={project.logo} alt={`${project.title} app icon`} loading="lazy" /><span><strong>{project.title}</strong><small>iOS app</small></span></div>)}</div><a className="github-projects" href="https://github.com/zakariab0?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="View Zakaria Bounou's public projects on GitHub"><SiGithub aria-hidden="true" /><span>GitHub projects</span><span aria-hidden="true">↗</span></a></div>
     </section>
   );
 }
