@@ -24,6 +24,22 @@
   },
   "experience": [
     {
+      "id": "freelance",
+      "company": "Independent",
+      "position": "Freelance Software Developer",
+      "location": "Remote",
+      "startDate": "2022",
+      "current": true,
+      "description": "Built and shipped client websites and mobile apps, from product design to deployment.",
+      "responsibilities": [],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Android",
+        "Node.js"
+      ]
+    },
+    {
       "id": "lve",
       "company": "La Voie Express",
       "position": "Full-Stack Software Engineer",
@@ -300,7 +316,8 @@
       "date": "2026",
       "category": "Technical Competition",
       "featured": true,
-      "url": "https://www.instagram.com/p/Dg0a35gF2Wf/"
+      "url": "https://www.instagram.com/p/Dg0a35gF2Wf/",
+      "logo": "/logos/award-edf.svg"
     },
     {
       "id": "cop28",
@@ -308,7 +325,8 @@
       "description": "Excellence award for incubated project at COP28 international climate conference in Dubai",
       "date": "2023",
       "category": "Innovation",
-      "featured": true
+      "featured": true,
+      "logo": "/logos/award-cop28.svg"
     },
     {
       "id": "green-startup",
@@ -316,7 +334,8 @@
       "description": "Second place winner in Green Startups Bootcamp competition",
       "date": "2023",
       "category": "Entrepreneurship",
-      "featured": true
+      "featured": true,
+      "logo": "/logos/award-green-startups.svg"
     },
     {
       "id": "robotics",
@@ -324,7 +343,8 @@
       "description": "Third place in national robotics competition at Private University of Fez",
       "date": "2023",
       "category": "Technical Competition",
-      "featured": false
+      "featured": false,
+      "logo": "/logos/award-upf.png"
     }
   ],
   "languages": [

@@ -22,7 +22,13 @@
     "status": "active",
     "website": "https://www.miqataiapp.com",
     "demoLabel": "App Store",
-    "logo": "/logos/miqat.png"
+    "logo": "/logos/miqat.png",
+    "regions": [
+      {
+        "name": "Saudi Arabia",
+        "flag": "/logos/flag-sa.svg"
+      }
+    ]
   },
   {
     "slug": "atelier-altagna",
@@ -30,7 +36,17 @@
     "category": "Web",
     "website": "https://atelier-altagna-client-2026.shrewdmorel132.chatgpt.site",
     "description": "A client website for Altagna Créateur, a Corsican maker of perfumes, soaps and home fragrances.",
-    "logo": "/logos/altagna.webp"
+    "logo": "/logos/altagna.webp",
+    "regions": [
+      {
+        "name": "Corsica",
+        "flag": "/logos/flag-corsica.svg"
+      },
+      {
+        "name": "France",
+        "flag": "/logos/flag-fr.svg"
+      }
+    ]
   },
   {
     "slug": "beon-gmbh",
@@ -38,7 +54,13 @@
     "category": "Web",
     "website": "https://beon-gmbh.de",
     "description": "A German-language website for a Wiesbaden building services company covering plumbing, heating, air conditioning and electrical work.",
-    "logo": "/logos/beon.webp"
+    "logo": "/logos/beon.webp",
+    "regions": [
+      {
+        "name": "Germany",
+        "flag": "/logos/flag-de.svg"
+      }
+    ]
   },
   {
     "slug": "nailah-ai",
@@ -46,7 +68,13 @@
     "category": "Web",
     "website": "https://g3nie.tech/nailahai",
     "description": "A product site for an AI nail design app that previews manicure styles on a photo of your own hand.",
-    "logo": "/logos/nailah.png"
+    "logo": "/logos/nailah.png",
+    "regions": [
+      {
+        "name": "Saudi Arabia",
+        "flag": "/logos/flag-sa.svg"
+      }
+    ]
   },
   {
     "slug": "oxemt",
@@ -66,7 +94,13 @@
     "year": 2023,
     "status": "active",
     "website": "https://oxemt.org",
-    "logo": "/logos/oxemt.png"
+    "logo": "/logos/oxemt.png",
+    "regions": [
+      {
+        "name": "United Kingdom",
+        "flag": "/logos/flag-gb.svg"
+      }
+    ]
   },
   {
     "slug": "tadartino",
@@ -88,7 +122,29 @@
     "year": 2022,
     "status": "active",
     "website": "https://tadartino.ma",
-    "logo": "/logos/tadartino.webp"
+    "logo": "/logos/tadartino.webp",
+    "regions": [
+      {
+        "name": "Morocco",
+        "flag": "/logos/flag-ma.svg"
+      },
+      {
+        "name": "Europe",
+        "flag": "/logos/flag-eu.svg"
+      }
+    ]
+  },
+  {
+    "slug": "sakinah-ai",
+    "title": "Sakinah AI",
+    "category": "Mobile · Android",
+    "website": "https://play.google.com/store/apps/details?id=com.sakinah.ai",
+    "description": "Android prayer app that blocks chosen apps during prayer time and uses prayer mat scanning to unlock.",
+    "logo": "/logos/sakinah.png",
+    "featured": true,
+    "year": 2026,
+    "status": "active",
+    "role": "Android development"
   },
   {
     "slug": "miqat-os",
