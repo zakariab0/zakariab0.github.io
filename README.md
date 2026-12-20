@@ -2,7 +2,9 @@
 
 Modern, performant portfolio website built with Next.js 15, showcasing full-stack engineering expertise and projects.
 
-**Live Site**: [zakariabounou.vercel.app](https://zakariabounou.vercel.app)
+**Portfolio**: [g3nie.tech](https://g3nie.tech)
+
+**Custom domain**: [Setup for g3nie.tech](docs/custom-domain.md)
 
 ## Overview
 

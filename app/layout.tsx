@@ -4,9 +4,7 @@ import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import Footer from "./components/footer";
-import { Analytics } from "@vercel/analytics/react";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { baseUrl } from "./sitemap";
+import { siteUrl } from "./site";
 
 export const viewport: Viewport = {
   themeColor: [
@@ -16,7 +14,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(baseUrl),
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
   title: {
     default: "Zakaria Bounou",
     template: "%s | Zakaria Bounou",
@@ -25,24 +24,15 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Zakaria Bounou",
     description: "Full-Stack Software Engineer specializing in Java, PHP, Python, and modern web technologies.",
-    url: baseUrl,
+    url: siteUrl,
     siteName: "Zakaria Bounou",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: `${baseUrl}/preview-image.png`,
-        width: 1200,
-        height: 630,
-        alt: "Zakaria Bounou – Full-Stack Software Engineer",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "Zakaria Bounou",
     description: "Full-Stack Software Engineer specializing in Java, PHP, Python, and modern web technologies.",
-    images: [`${baseUrl}/preview-image.png`],
     creator: "@zakariabounou",
   },
   robots: {
@@ -57,12 +47,7 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: [
-      { url: "/favicon.ico" },
-      { url: "/icon-32.png", sizes: "32x32", type: "image/png" },
-      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
-    ],
-    apple: [{ url: "/apple-touch-icon.png" }],
+    icon: "/favicon.ico",
   },
   verification: {
     google: "NcYI6AaN1NLYNYRJKntQcoJ0stFodzOvIsNDpqXOGfw",
@@ -70,18 +55,8 @@ export const metadata: Metadata = {
 };
 
 // ================= JSON-LD blocks =================
-const siteUrl = "https://zakariabounou.vercel.app";
 const personId = `${siteUrl}#person`;
 const websiteId = `${siteUrl}#website`;
-
-const imageObject = {
-  "@context": "https://schema.org",
-  "@type": "ImageObject",
-  "@id": `${siteUrl}#headshot`,
-  url: `${siteUrl}/zakaria-bounou.jpg`,
-  contentUrl: `${siteUrl}/zakaria-bounou.jpg`,
-  caption: "Zakaria Bounou headshot",
-};
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
@@ -105,7 +80,6 @@ const personJsonLd = {
   alternateName: ["zakariab0"],
   jobTitle: "Full-Stack Software Engineer",
   url: siteUrl,
-  image: { "@id": `${siteUrl}#headshot` },
   sameAs: [
     "https://github.com/zakariab0",
     "https://linkedin.com/in/zakariabounou",
@@ -132,12 +106,6 @@ const personJsonLd = {
     "Technical writing",
     "Developer tooling",
   ],
-  knowsLanguage: ["en", "hi"], // optional but nice
-  address: {
-    "@type": "PostalAddress",
-    addressCountry: "IN",
-    addressLocality: "Ahmedabad",
-  },
 };
 
 const cx = (...classes: Array<string | false | null | undefined>) =>
@@ -158,11 +126,6 @@ export default function RootLayout({
       )}
     >
       <body className="antialiased max-w-xl mx-4 mt-8 lg:mx-auto">
-        {/* JSON-LD (OK in body) */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(imageObject) }}
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
@@ -176,8 +139,6 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );

@@ -1,4 +1,4 @@
-import { FaEnvelope, FaGithub, FaLinkedin, FaDownload } from "react-icons/fa6";
+import { FaEnvelope, FaGithub, FaLinkedin, FaDownload, FaArrowDown } from "react-icons/fa6";
 import ExperienceTimeline from "./components/sections/experience-timeline";
 import SkillsGrid from "./components/sections/skills-grid";
 import ProjectsShowcase from "./components/sections/projects-showcase";
@@ -64,6 +64,14 @@ export default function Page() {
           </a>
 
           <a
+            href="#projects"
+            className="inline-flex items-center gap-2 rounded-xl border border-neutral-300 px-4 py-2.5 text-sm font-medium text-neutral-800 hover:bg-neutral-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 dark:border-neutral-700 dark:text-neutral-100 dark:hover:bg-neutral-900"
+          >
+            <FaArrowDown aria-hidden="true" />
+            View live projects
+          </a>
+
+          <a
             href={content.personal.github}
             target="_blank"
             rel="noopener noreferrer"
@@ -125,6 +133,10 @@ export default function Page() {
         </div>
       </header>
 
+      <div className="my-16">
+        <ProjectsShowcase />
+      </div>
+
       {/* Achievements */}
       <div className="my-16">
         <Achievements />
@@ -140,10 +152,6 @@ export default function Page() {
         <SkillsGrid />
       </div>
 
-      {/* Projects Showcase */}
-      <div className="my-16">
-        <ProjectsShowcase />
-      </div>
     </section>
   );
 }

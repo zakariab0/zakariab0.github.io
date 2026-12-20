@@ -28,19 +28,22 @@ jobs:
           node-version: "20"
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v2
+        uses: pnpm/action-setup@v4
         with:
-          version: 8
+          version: 9.15.9
 
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v4
         with:
           static_site_generator: next
 
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile
 
       - name: Build with Next.js
+        env:
+          SITE_URL: https://g3nie.tech
         run: pnpm build
 
       - name: Upload artifact

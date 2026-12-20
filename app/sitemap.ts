@@ -1,11 +1,7 @@
-export const baseUrl = "https://zakariab0.github.io";
-export const dynamic = 'force-static';
+import { siteUrl } from "./site";
 
-export default async function sitemap() {
-  let routes = [""].map((route) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: new Date().toISOString().split("T")[0],
-  }));
+export const dynamic = "force-static";
 
-  return routes;
+export default function sitemap() {
+  return [{ url: siteUrl + "/" }];
 }

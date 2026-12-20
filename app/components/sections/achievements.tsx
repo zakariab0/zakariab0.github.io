@@ -13,7 +13,7 @@ export default function Achievements() {
       <h2 className="text-2xl font-bold mb-8 text-neutral-900 dark:text-neutral-100">
         Awards & Achievements
       </h2>
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="grid gap-4 sm:grid-cols-2">
         {content.achievements.map((achievement) => {
           const Icon = iconMap[achievement.category as keyof typeof iconMap];
           return (
@@ -41,6 +41,16 @@ export default function Achievements() {
               <p className="text-sm text-neutral-600 dark:text-neutral-400">
                 {achievement.description}
               </p>
+              {"url" in achievement && achievement.url && (
+                <a
+                  href={achievement.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-block rounded-sm text-sm font-medium underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                >
+                  See the award announcement
+                </a>
+              )}
             </div>
           );
         })}

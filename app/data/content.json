@@ -24,33 +24,6 @@
   },
   "experience": [
     {
-      "id": "freelance",
-      "company": "Independent / Freelance",
-      "position": "Freelance Web & Mobile Developer",
-      "location": "Remote",
-      "startDate": "2022-01",
-      "endDate": null,
-      "current": true,
-      "description": "Design, build and ship web and mobile products end-to-end — for clients and my own apps.",
-      "responsibilities": [
-        "Miqat AI — published iOS/Android Fajr-alarm app with on-device AI (React Native, Supabase)",
-        "Wardak & Sahsah — native iOS apps (SwiftUI, Screen Time / Family Controls)",
-        "Tadartino — MERN real-estate platform deployed on AWS",
-        "OXEMT — school-support-center website (marketing, member area, online registration)",
-        "Lead Finder — Python scraping + outreach platform with a Streamlit dashboard"
-      ],
-      "technologies": [
-        "React Native",
-        "SwiftUI",
-        "Node.js",
-        "React",
-        "Python",
-        "MongoDB",
-        "Supabase",
-        "AWS"
-      ]
-    },
-    {
       "id": "lve",
       "company": "La Voie Express",
       "position": "Full-Stack Software Engineer",
@@ -320,6 +293,15 @@
     ]
   },
   "achievements": [
+    {
+      "id": "edf-corse-hackathon",
+      "title": "1st Place - Prix EDF Corse",
+      "description": "Team winner in the EDF Corse category at the Università di Corsica Hackathon Coding Challenge.",
+      "date": "2026",
+      "category": "Technical Competition",
+      "featured": true,
+      "url": "https://www.instagram.com/p/Dg0a35gF2Wf/"
+    },
     {
       "id": "cop28",
       "title": "Excellence Trophy - COP28 Dubai",
