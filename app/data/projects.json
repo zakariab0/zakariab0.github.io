@@ -21,28 +21,32 @@
     "year": 2026,
     "status": "active",
     "website": "https://www.miqataiapp.com",
-    "demoLabel": "App Store"
+    "demoLabel": "App Store",
+    "logo": "/logos/miqat.png"
   },
   {
     "slug": "atelier-altagna",
     "title": "Atelier Altagna",
     "category": "Web",
     "website": "https://atelier-altagna-client-2026.shrewdmorel132.chatgpt.site",
-    "description": "A client website for Altagna Créateur, a Corsican maker of perfumes, soaps and home fragrances."
+    "description": "A client website for Altagna Créateur, a Corsican maker of perfumes, soaps and home fragrances.",
+    "logo": "/logos/altagna.webp"
   },
   {
     "slug": "beon-gmbh",
     "title": "BEON GmbH",
     "category": "Web",
     "website": "https://beon-gmbh.de",
-    "description": "A German-language website for a Wiesbaden building services company covering plumbing, heating, air conditioning and electrical work."
+    "description": "A German-language website for a Wiesbaden building services company covering plumbing, heating, air conditioning and electrical work.",
+    "logo": "/logos/beon.webp"
   },
   {
     "slug": "nailah-ai",
     "title": "Nailah AI",
     "category": "Web",
     "website": "https://g3nie.tech/nailahai",
-    "description": "A product site for an AI nail design app that previews manicure styles on a photo of your own hand."
+    "description": "A product site for an AI nail design app that previews manicure styles on a photo of your own hand.",
+    "logo": "/logos/nailah.png"
   },
   {
     "slug": "oxemt",
@@ -61,7 +65,8 @@
     "featured": false,
     "year": 2023,
     "status": "active",
-    "website": "https://oxemt.org"
+    "website": "https://oxemt.org",
+    "logo": "/logos/oxemt.png"
   },
   {
     "slug": "tadartino",
@@ -82,7 +87,8 @@
     "featured": true,
     "year": 2022,
     "status": "active",
-    "website": "https://tadartino.ma"
+    "website": "https://tadartino.ma",
+    "logo": "/logos/tadartino.webp"
   },
   {
     "slug": "miqat-os",
